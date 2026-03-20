@@ -1,0 +1,6 @@
+1. cd "master" location
+
+2. python build.py conf --disable-signing --deps-root C:\Users\Francisco\AgridderLastFork\audiogridder-deps --sdks-root C:\Users\Francisco\AgridderLastFork\audiogridder-master\sdks
+
+3. python build.py build --parallel
+  - this runs the build using all cores
